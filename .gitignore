@@ -1,0 +1,12 @@
+# data derived from the MIT Supercloud dataset (licence does not allow redistribution)
+data/
+gams/Data*.xlsx
+gams/*.gdx
+gams/*.lst
+gams/*.log
+gams/225*/
+results/load_export*.xlsx
+five_min.csv
+# outputs
+figures/out/
+__pycache__/

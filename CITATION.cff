@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and the MIT Supercloud dataset."
+title: "Grid-Responsive Scheduling of AI Training Workloads in Data Centers from Meter-Level Load Decomposition (code)"
+authors:
+  - family-names: Singh
+    given-names: Kamini
+    affiliation: "Nanyang Technological University"
+    orcid: "https://orcid.org/0000-0002-3559-6604"
+  - family-names: Ahir
+    given-names: "R. K"
+    affiliation: "Nanyang Technological University"
+  - family-names: Marinoni
+    given-names: Andrea
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-23"
+repository-code: "https://github.com/drkaminisingh/aidc-training-flexibility"
